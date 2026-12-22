@@ -1,0 +1,32 @@
+# Local sensitive samples & inventory outputs
+samples/
+*.csv
+*.log
+*.log.*
+*.reg
+*.db
+*.db-*
+*.dat
+*.dmp
+*.evtx
+*.etl
+
+# Internal development and verification records
+/docs/ARCH_CONTRACT.md
+/docs/HANDOFF_SPEC.md
+/docs/AUDIT_REPORT.md
+/docs/RELEASE_VERIFICATION.md
+
+# .NET build & publish artifacts
+bin/
+obj/
+publish/
+release/
+out/
+*.exe
+*.pdb
+*.zip
+.vs/
+*.user
+*.suo
+*.cache

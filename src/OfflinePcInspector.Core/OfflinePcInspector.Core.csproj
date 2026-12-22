@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    ARCH_CONTRACT §1: net8.0-windows class library, x64, zero third-party NuGet packages.
+    System.Text.Json, Microsoft.Win32.Registry, System.Text.Encoding.CodePages and the
+    file-system ACL extensions all come from the shared framework (no PackageReference).
+  -->
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>OfflinePcInspector.Core</RootNamespace>
+    <AssemblyName>OfflinePcInspector.Core</AssemblyName>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="OfflinePcInspector.CoreChecks" />
+  </ItemGroup>
+
+</Project>
